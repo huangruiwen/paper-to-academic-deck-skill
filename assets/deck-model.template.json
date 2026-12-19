@@ -1,0 +1,111 @@
+{
+  "schema": "paper2deck/deck-model-v2",
+  "title": "FILL: deck title (from the paper, verbatim where possible)",
+  "goal": "FILL: what the audience must take away",
+  "audience": "FILL: audience from case.json / task.md",
+  "duration_minutes": null,
+  "max_slides": null,
+  "narrative_arc": [
+    "FILL: research question",
+    "FILL: gap / why existing approaches fail",
+    "FILL: method",
+    "FILL: decisive evidence 1",
+    "FILL: decisive evidence 2",
+    "FILL: conclusion and limitation"
+  ],
+  "qa_appendix": [],
+  "slides": [
+    {
+      "id": "S1",
+      "role": "question",
+      "title": "FILL: question as a short speakable phrase",
+      "claim": "FILL: one sentence, the single claim of this page",
+      "evidence_strength": "moderate",
+      "claim_evidence": {
+        "quote": "FILL: verbatim sentence from paper.json.raw_text",
+        "locator": "FILL: Abstract / Sec. 1 / p.1",
+        "source": "FILL: actual material file name"
+      },
+      "claims": [
+        {"text": "FILL: short speakable bullet", "level": 0, "evidence": {"quote": "FILL: verbatim", "locator": "FILL: section/page"}, "evidence_strength": "moderate"}
+      ],
+      "table": null,
+      "assets": [],
+      "qa": [],
+      "notes": {
+        "transition": "FILL: how this page connects to the next one",
+        "prose": "FILL: speaking cue that does not repeat the claim",
+        "emphasis": "FILL: what to point at",
+        "supplement": "FILL: extra evidence if challenged"
+      }
+    },
+    {
+      "id": "S2",
+      "role": "method",
+      "title": "FILL",
+      "claim": "FILL",
+      "evidence_strength": "moderate",
+      "claim_evidence": {"quote": "FILL", "locator": "FILL: Methods / Fig. N / p.N", "source": "FILL"},
+      "claims": [],
+      "table": null,
+      "assets": [],
+      "qa": [],
+      "notes": {"transition": "FILL", "emphasis": "FILL"}
+    },
+    {
+      "id": "S3",
+      "role": "evidence",
+      "title": "FILL: the result, not the figure caption",
+      "claim": "FILL: one evidence-bound claim",
+      "evidence_strength": "strong",
+      "claim_evidence": {"quote": "FILL: verbatim result sentence", "locator": "FILL: Fig. N / p.N", "source": "FILL"},
+      "claims": [
+        {"text": "FILL: verbatim number + unit, copied from paper.json.numbers", "level": 0, "evidence": {"quote": "FILL", "locator": "FILL"}}
+      ],
+      "table": null,
+      "assets": [],
+      "qa": [{"q": "FILL: likely question", "a": "FILL: answer", "evidence": "FILL: locator"}],
+      "notes": {"transition": "FILL", "emphasis": "FILL: axis units, conditions", "supplement": "FILL"}
+    },
+    {
+      "id": "S4",
+      "role": "evidence",
+      "title": "FILL",
+      "claim": "FILL",
+      "evidence_strength": "strong",
+      "claim_evidence": {"quote": "FILL", "locator": "FILL: Table N / p.N", "source": "FILL"},
+      "claims": [],
+      "table": null,
+      "assets": [],
+      "qa": [],
+      "notes": {"transition": "FILL", "emphasis": "FILL"}
+    },
+    {
+      "id": "S5",
+      "role": "conclusion",
+      "title": "FILL",
+      "claim": "FILL",
+      "evidence_strength": "moderate",
+      "claim_evidence": {"quote": "FILL", "locator": "FILL: Discussion / p.N", "source": "FILL"},
+      "claims": [],
+      "table": null,
+      "assets": [],
+      "qa": [],
+      "notes": {"transition": "FILL", "emphasis": "FILL"}
+    },
+    {
+      "id": "S6",
+      "role": "limitation",
+      "title": "FILL: conditions and limits",
+      "claim": "FILL",
+      "evidence_strength": "moderate",
+      "claim_evidence": {"quote": "FILL: verbatim limitation sentence", "locator": "FILL: Limitations / p.N", "source": "FILL"},
+      "claims": [],
+      "table": null,
+      "assets": [],
+      "qa": [],
+      "notes": {"transition": "FILL", "supplement": "FILL"}
+    }
+  ],
+  "_note": "SYNTHETIC SKELETON - fill every FILL from the actual paper.json and case.json. This is not a prepared answer."
+}

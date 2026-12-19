@@ -1,0 +1,33 @@
+{
+  "_EXAMPLE_ONLY": "SYNTHETIC edit-op fixture for the --start / --edits path; not an official case result.",
+  "ops": [
+    {
+      "op": "retitle",
+      "slide": 2,
+      "old": "FILL: exact current text of the target <a:t> run",
+      "new": "FILL: new text supported by paper.json",
+      "reason": "FILL: Fig. 3 / p.7 shows ...; keep the number and unit verbatim"
+    },
+    {
+      "op": "set_text",
+      "slide": 2,
+      "old": "FILL",
+      "new": "FILL",
+      "reason": "FILL"
+    },
+    {
+      "op": "set_notes",
+      "slide": 2,
+      "text": "FILL: transition, emphasis, supplementary evidence, Q&A - do not repeat slide text",
+      "reason": "FILL"
+    },
+    {
+      "op": "add_evidence_footer",
+      "slide": 2,
+      "text": "Source: Fig. 3 / p.7",
+      "reason": "FILL: page-level provenance required by the task"
+    }
+  ],
+  "supported_ops": ["retitle", "set_title", "set_text", "set_notes", "add_evidence_footer", "add_source_line"],
+  "rule": "Every op carries a reason/evidence. Non-targeted slide parts are preserved byte-for-byte and listed in preserved_parts."
+}

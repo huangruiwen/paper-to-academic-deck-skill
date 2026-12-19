@@ -1,0 +1,11 @@
+# Runtime dependencies (informational)
+# Required: Python 3.9+ standard library ONLY (zipfile, xml.etree.ElementTree, re, json, subprocess, shutil, zlib).
+# NO pip / python-pptx / lxml / Pillow: the evaluation sandbox does not provide pip or python-pptx.
+# Optional external tools, used only when present (absence is reported honestly, never faked):
+#   pdftotext              - PDF text layer (pdf-text-tool)
+#   soffice / libreoffice  - headless PPTX -> PDF (office-renderer)
+#   pdftoppm               - PDF page -> PNG previews (pdf-render-tool)
+#   pdfinfo, pdffonts      - PDF page count, embedded font provenance
+#   fc-list                - system font discovery (font-discovery)
+#   OCR / latex tools      - only via the case's environment/resources.yaml tool list
+# Engine: stdlib-ooxml-template-inheritance/2.0

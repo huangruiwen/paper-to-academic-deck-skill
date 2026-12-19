@@ -1,0 +1,41 @@
+{
+  "schema": "paper2deck/deck-model-v2 (informative JSON-Schema-like field list, not enforced by a JSON-Schema validator)",
+  "top_level": {
+    "schema": "string, fixed 'paper2deck/deck-model-v2'",
+    "title": "string, deck title",
+    "goal": "string, take-away for the audience",
+    "audience": "string, from case/task, e.g. department colloquium / group meeting",
+    "duration_minutes": "number|null, from case/task",
+    "max_slides": "number|null, from case/task; check_model enforces the limit",
+    "narrative_arc": "string[], ordered narrative beats (NOT paper section order)",
+    "qa_appendix": "string[] or object[], backup questions and locators",
+    "slides": "Slide[]"
+  },
+  "slide": {
+    "id": "string, stable page id (S1, S2, ...)",
+    "role": "enum: title|opening|question|gap|method|evidence|result|conclusion|limitation|transition|closing|qa|summary",
+    "title": "string, short speakable title",
+    "claim": "string, ONE claim for this page (not a copied abstract paragraph)",
+    "evidence_strength": "enum: strong|moderate|weak",
+    "claim_evidence": {
+      "quote": "string, VERBATIM substring of paper.json.raw_text",
+      "locator": "string, Fig N / Table N / Sec N / p.N - must exist in paper.json figure/table list",
+      "source": "string, actual material file name"
+    },
+    "claims": "array of {text, level(0|1), evidence?: {quote, locator}, evidence_strength?}; <=6 items",
+    "table": "null or {header: string[], rows: string[][]}; numeric cells are verbatim strings",
+    "assets": "array of {file: existing path, caption, locator, kind: data|schematic|unknown}",
+    "qa": "array of {q, a, evidence?}; used in speaker notes",
+    "notes": "string or {transition?, prose?, emphasis?, supplement?}; must not repeat title/claim"
+  },
+  "invariants": [
+    "one claim per slide; narrative beats follow the paper's contribution, not section order",
+    "every number, unit, method name and figure/table label is copied verbatim from paper.json",
+    "every locator resolves to a real figure/table/section/page in paper.json",
+    "speaker notes are narration (transition/emphasis/supplement/Q&A), not restated page text",
+    "no more than 7 body lines per slide including the automatic 'Source: ...' line",
+    "long bullets (>110 chars) are warnings; shorten instead of shrinking font size",
+    "assets may only reference real files; missing figures are omitted with a reason"
+  ],
+  "engine_output": "build_deck.py maps role/assets/table to an existing slideLayout; writes <p:ph> without <a:xfrm> so layout geometry and typography are inherited."
+}

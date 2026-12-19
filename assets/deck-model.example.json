@@ -1,0 +1,52 @@
+{
+  "schema": "paper2deck/deck-model-v2",
+  "_EXAMPLE_ONLY": "SYNTHETIC INTERFACE FIXTURE. Not a real paper, not an official case, not a prepared answer. Illustrative output only.",
+  "title": "SYNTHETIC interface fixture (illustrative example)",
+  "goal": "Show the shape of a filled deck model",
+  "audience": "skill maintainer",
+  "duration_minutes": 5,
+  "max_slides": 8,
+  "narrative_arc": ["question", "method", "evidence", "conclusion"],
+  "qa_appendix": [],
+  "slides": [
+    {
+      "id": "S1",
+      "role": "question",
+      "title": "Why the interface fixture exists",
+      "claim": "The fixture demonstrates a two-command pipeline",
+      "evidence_strength": "weak",
+      "claim_evidence": {"quote": "Synthetic fixture: this page is an interface example.", "locator": "Synthetic / p.1", "source": "synthetic.txt"},
+      "claims": [{"text": "Audience: maintainers", "level": 0}],
+      "table": null,
+      "assets": [],
+      "qa": [],
+      "notes": {"transition": "Explain that this is only a fixture.", "emphasis": "Point out it contains no scientific data."}
+    },
+    {
+      "id": "S2",
+      "role": "evidence",
+      "title": "Illustrative result line",
+      "claim": "A placeholder result line accompanies Fig. 1",
+      "evidence_strength": "moderate",
+      "claim_evidence": {"quote": "Fig. 1 A placeholder plot showing 12 % improvement (n = 3).", "locator": "Fig. 1 / p.1", "source": "synthetic.txt"},
+      "claims": [{"text": "12 % improvement", "level": 0}, {"text": "n = 3", "level": 1}],
+      "table": null,
+      "assets": [],
+      "qa": [{"q": "Is this a real measurement?", "a": "No, synthetic fixture.", "evidence": "Synthetic / p.1"}],
+      "notes": {"transition": "Move from interface to conclusion.", "emphasis": "Mention the figure is a placeholder."}
+    },
+    {
+      "id": "S3",
+      "role": "conclusion",
+      "title": "Illustrative conclusion",
+      "claim": "The pipeline is runnable",
+      "evidence_strength": "weak",
+      "claim_evidence": {"quote": "Conclusion: The pipeline is runnable.", "locator": "Conclusion / p.1", "source": "synthetic.txt"},
+      "claims": [],
+      "table": null,
+      "assets": [],
+      "qa": [],
+      "notes": {"transition": "Close with the self-check result."}
+    }
+  ]
+}
