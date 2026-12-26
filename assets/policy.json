@@ -1,0 +1,11 @@
+{
+  "min_body_font_pt": 14,
+  "min_title_font_pt": 22,
+  "min_source_font_pt": 10,
+  "max_bullets_per_slide": 4,
+  "max_chars_per_bullet_cjk": 28,
+  "max_words_per_bullet_latin": 45,
+  "max_preview_png_per_run": 1,
+  "render_contact_sheet_width": 1600,
+  "notes_max_ngram_overlap": 0.35
+}
