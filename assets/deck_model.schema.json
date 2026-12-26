@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DeckModel",
+  "description": "Narrative-first, evidence-bound slide model consumed by the paper-to-academic-deck scripts.",
+  "type": "object",
+  "required": ["title", "goal", "audience", "narrative_arc", "slides"],
+  "properties": {
+    "schema": {"type": "string"},
+    "title": {"type": "string"},
+    "goal": {"type": "string"},
+    "audience": {"type": "string"},
+    "duration_minutes": {"type": ["number", "null"]},
+    "language": {"type": "string"},
+    "narrative_arc": {"type": "array", "items": {"type": "string"}, "minItems": 3},
+    "qa_appendix": {"type": "array", "items": {"type": "object"}},
+    "slides": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "role", "title", "claim", "evidence_strength", "claim_evidence", "claims", "notes"],
+        "properties": {
+          "id": {"type": "string"},
+          "role": {"enum": ["title", "question", "gap", "method", "evidence", "synthesis", "limitations", "closing"]},
+          "layout_hint": {"type": ["string", "null"]},
+          "title": {"type": "string"},
+          "claim": {"type": "string"},
+          "evidence_strength": {"enum": ["strong", "moderate", "weak"]},
+          "claim_evidence": {"$ref": "#/$defs/evidence"},
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["text", "evidence"],
+              "properties": {
+                "text": {"type": "string"},
+                "display": {"type": ["string", "null"]},
+                "evidence": {"$ref": "#/$defs/evidence"}
+              }
+            }
+          },
+          "table": {"type": ["object", "null"]},
+          "assets": {"type": "array", "items": {"type": "object"}},
+          "qa": {"type": "array", "items": {"type": "object"}},
+          "notes": {"type": "string"},
+          "source_footer": {"type": ["string", "null"]}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["locator", "source", "quote", "kind"],
+      "properties": {
+        "locator": {"type": "string"},
+        "source": {"type": "string"},
+        "quote": {"type": "string"},
+        "kind": {"enum": ["figure", "table", "section", "number", "equation", "schematic"]}
+      }
+    }
+  }
+}
