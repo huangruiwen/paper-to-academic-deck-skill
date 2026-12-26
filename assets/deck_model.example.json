@@ -1,0 +1,82 @@
+{
+  "_synthetic_example": true,
+  "_notice": "SYNTHETIC INTERFACE FIXTURE ONLY - fictional paper and made-up numbers; NOT a formal case answer.",
+  "schema": "deck-model/v1",
+  "title": "Synthetic Demo: Adaptive Filtering for Noisy Sensors",
+  "goal": "Demonstrate the deck-model interface and script pipeline with a fictional example.",
+  "audience": "Graduate seminar (synthetic example)",
+  "duration_minutes": 10,
+  "narrative_arc": [
+    "Noisy sensor readings limit tracking accuracy in low-light conditions.",
+    "A gate-weighted adaptive filter suppresses outliers without extra hardware.",
+    "Fig. 1 and Table 1 show lower error than the static baseline.",
+    "Gains depend on calibrated noise variance; outdoor validation remains open."
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "role": "title",
+      "title": "Adaptive Filtering for Noisy Sensors",
+      "claim": "A gate-weighted filter improves tracking under calibrated noise.",
+      "evidence_strength": "moderate",
+      "claim_evidence": {
+        "locator": "§1, p.1",
+        "source": "synthetic-paper.txt",
+        "quote": "We study tracking under calibrated sensor noise.",
+        "kind": "section"
+      },
+      "claims": [],
+      "notes": "开场先说明这是接口演示夹具而非真实案例；随后引出噪声与门控权重的关系。",
+      "qa": []
+    },
+    {
+      "id": "s2",
+      "role": "evidence",
+      "title": "Gate weighting reduces synthetic tracking error",
+      "claim": "Gate weighting lowers mean error from 4.2 cm to 2.1 cm in the synthetic test.",
+      "evidence_strength": "moderate",
+      "claim_evidence": {
+        "locator": "Table 1, p.3",
+        "source": "synthetic-paper.txt",
+        "quote": "Table 1: mean error 4.2 cm (baseline) vs 2.1 cm (gated).",
+        "kind": "table"
+      },
+      "claims": [
+        {
+          "text": "Mean error: 2.1 cm vs 4.2 cm baseline",
+          "display": "2.1 cm",
+          "evidence": {
+            "locator": "Table 1, p.3",
+            "source": "synthetic-paper.txt",
+            "quote": "Table 1: mean error 4.2 cm (baseline) vs 2.1 cm (gated).",
+            "kind": "table"
+          }
+        }
+      ],
+      "notes": "强调这里的数值仅为接口演示；真实汇报需逐字引用论文 Table 1 并说明样本条件。若被问到显著性，请回到原文表格脚注。",
+      "qa": [
+        {
+          "question": "Was the improvement statistically significant?",
+          "answer": "Synthetic fixture only; in a real case cite the exact p-value and test from the paper.",
+          "locator": "Table 1, p.3"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "role": "limitations",
+      "title": "Calibration requirement bounds applicability",
+      "claim": "The synthetic design assumes calibrated noise variance.",
+      "evidence_strength": "weak",
+      "claim_evidence": {
+        "locator": "§5, p.4",
+        "source": "synthetic-paper.txt",
+        "quote": "Outdoor validation with uncalibrated sensors remains open.",
+        "kind": "section"
+      },
+      "claims": [],
+      "notes": "收尾时把边界条件讲清楚，避免听众把合成演示当成实证结论。",
+      "qa": []
+    }
+  ]
+}
